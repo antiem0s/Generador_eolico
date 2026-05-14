@@ -1,0 +1,6 @@
+{
+  "name": "Simulador DFIG Pro",
+  "description": "Simulador avanzado de aerogenerador DFIG con visualización en tiempo real y cálculos de potencia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
